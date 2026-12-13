@@ -100,6 +100,21 @@ Banking_Portfolio/
 
 The consolidated SQL scripts are packaged for reproducibility; the revised versions have not been independently executed against a fresh database. The original CSV's redistribution rights and a full source-to-target date audit have not been independently verified. Share the dataset or imported PBIX publicly only when authorized; an imported PBIX can contain underlying borrower-level data.
 
+## Dashboard Previews
+
+### 1. Executive Overview
+![Executive Overview](04_Screenshots/1_Executive_Overview.png)
+
+### 2. Credit Risk Analysis
+![Credit Risk Analysis](04_Screenshots/02_Credit_Risk_Analysis.png)
+
+### 3. Financial Performance
+![Financial Performance](04_Screenshots/03_Financial_Performance.png)
+
+### 4. Customer Analytics
+![Customer Analytics](04_Screenshots/04_Customer_Analytics.png)
+
+
 ## Author
 
 Sravan Tej Reddy Kondeti | [GitHub](https://github.com/Sravan-kondeti)
